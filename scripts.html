@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأدوات والسكربتات — VIZORA</title>
+<meta name="description" content="أدوات وسكربتات مفتوحة المصدر مبنية وشغالة: siteaudit وPulse وRelay.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="logo">V</span> VIZORA</a>
+    <nav class="nav">
+      <a href="index.html#sites">المواقع</a>
+      <a href="scripts.html">الأدوات</a>
+      <a href="templates.html">التحميلات</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>الأدوات والسكربتات</h1>
+      <p class="sub">ثلاث أدوات مبنية فعلًا وبتشتغل من غير تثبيت تقريبًا. كل واحدة ليها كود جاهز تنسخه، وملف تنزّله، ومكتوب فيها إيه اللي محتاجه جهازك.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#siteaudit">ابدأ من siteaudit</a>
+        <a class="btn btn-ghost" href="index.html">رجوع للرئيسية</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="siteaudit">
+    <div class="wrap">
+      <h2 class="sec">siteaudit — فاحص صفحة واحدة</h2>
+      <p class="sec-note">أمر واحد يفحص أي صفحة: كود الحالة والتحويلات، العنوان والوصف، ترتيب العناوين، الصور من غير وصف، وسوم Open Graph، المحتوى المختلط، والهيدرز الأمنية. فيه وضع JSON وأمر لفحص الروابط.</p>
+      <article class="card">
+        <span class="tag free">مجاني · MIT</span>
+        <h3>التشغيل</h3>
+        <p>محتاج Python 3 بس — مكتبة قياسية، من غير pip.</p>
+        <pre class="code"><code>python3 siteaudit.py https://example.com
+python3 siteaudit.py https://example.com --json
+python3 siteaudit.py https://example.com --check-links 10</code></pre>
+        <div class="row">
+          <button class="copy" data-copy="python3 siteaudit.py https://example.com">انسخ الأمر</button>
+          <a class="open" href="https://raw.githubusercontent.com/volex960/siteaudit/main/siteaudit.py" target="_blank" rel="noopener">نزّل siteaudit.py ←</a>
+        </div>
+        <div class="row">
+          <span class="meta">كود الخروج: 0 تمام · 1 تحذيرات · 2 فيه مشكلة</span>
+          <a class="open" href="https://github.com/volex960/siteaudit/archive/refs/heads/main.zip" target="_blank" rel="noopener">المستودع كامل ZIP ←</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="pulse">
+    <div class="wrap">
+      <h2 class="sec">Pulse — لوحة تحليلات</h2>
+      <p class="sec-note">لوحة إيرادات واحتفاظ: كروت KPI بفروق الفترة اللي قبلها، رسومات SVG مكتوبة بالإيد، جدول بحث وفلترة وترتيب، تصدير CSV، وفترات 7/30/90 يوم. واجهتها إنجليزي، والكود كله مقروء من أول لآخر سطر.</p>
+      <article class="card">
+        <span class="tag free">مجاني · MIT</span>
+        <h3>التشغيل</h3>
+        <p>محتاج Node 20 أو أحدث. مفيش حزم تتثبّت.</p>
+        <pre class="code"><code>npm start      # http://127.0.0.1:3100
+npm test       # 13 اختبار
+npm run data   # يعيد توليد البيانات التجريبية</code></pre>
+        <div class="row">
+          <button class="copy" data-copy="npm start">انسخ الأمر</button>
+          <a class="open" href="https://github.com/volex960/pulse-dashboard/archive/refs/heads/main.zip" target="_blank" rel="noopener">نزّل ZIP ←</a>
+        </div>
+        <div class="row"><span class="meta">مفيش نسخة مستضافة على الإنترنت — بتشغّلها على جهازك.</span><a class="open" href="https://github.com/volex960/pulse-dashboard" target="_blank" rel="noopener">المستودع ←</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="relay">
+    <div class="wrap">
+      <h2 class="sec">Relay — بداية SaaS</h2>
+      <p class="sec-note">حسابات وجلسات (scrypt وكوكيز موقّعة)، مساحات عمل متعددة، أدوار، حدود خطط مفروضة على السيرفر، وفواتير بتتفعّل من ويب هوك متحقّق فقط. Node عادي، حوالي 1300 سطر.</p>
+      <article class="card">
+        <span class="tag free">مجاني · MIT</span>
+        <h3>التشغيل</h3>
+        <p>محتاج Node 20 أو أحدث. مفيش npm install.</p>
+        <pre class="code"><code>git clone https://github.com/volex960/saas-starter.git
+cd saas-starter
+npm start      # http://127.0.0.1:3000</code></pre>
+        <div class="row">
+          <button class="copy" data-copy="git clone https://github.com/volex960/saas-starter.git &amp;&amp; cd saas-starter &amp;&amp; npm start">انسخ الأمر</button>
+          <a class="open" href="https://github.com/volex960/saas-starter/archive/refs/heads/main.zip" target="_blank" rel="noopener">نزّل ZIP ←</a>
+        </div>
+        <div class="row"><span class="meta">مزوّد الدفع جوّه المشروع بديل محلي لـ Stripe — مش بوابة دفع حقيقية.</span><a class="open" href="https://github.com/volex960/saas-starter" target="_blank" rel="noopener">المستودع ←</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2 class="sec">إيه اللي مش هنا</h2>
+      <p class="sec-note">مفيش أدوات مكتوبة على الفاضي. السكربتات اللي بنبيعها (زي سكربت المخزن) مكانها المتجر مش هنا، عشان مايبقاش فيه حاجة معروضة مرتين بسعرين.</p>
+      <div class="cta"><a class="btn btn-primary" style="background:var(--green);color:#fff" href="https://vizora-templates.netlify.app/" target="_blank" rel="noopener">المتجر</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>VIZORA Creative Media · القاهرة</div>
+    <div><a href="index.html">الرئيسية</a> · <a href="templates.html">التحميلات</a> · <a href="https://wa.me/447426112003" target="_blank" rel="noopener">واتساب</a></div>
+    <div>© <span id="year">2026</span></div>
+  </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
