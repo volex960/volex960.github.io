@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://volex960.github.io/sitemap.xml
+Sitemap: https://volex960.github.io/excel-balaraby/sitemap.xml
+Sitemap: https://volex960.github.io/daam-fanni/sitemap.xml
+Sitemap: https://volex960.github.io/matbakh-ektesady/sitemap.xml
+Sitemap: https://volex960.github.io/balcony-harvest/sitemap.xml
